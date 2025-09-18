@@ -1,0 +1,21 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-I/usr/lib/x86_64-linux-gnu/wx/include/gtk3-unicode-3.2",
+      "-I/usr/include/wx-3.2",
+      "-D_FILE_OFFSET_BITS=64",
+      "-DWXUSINGDLL",
+      "-D__WXGTK__",
+      "-pthread",
+      "-pthread",
+      "-o",
+      "myapp",
+      "src/main.cpp"
+    ],
+    "directory": "/home/deji/Documents/Computing/Artificial_Intelligence_Gui",
+    "file": "/home/deji/Documents/Computing/Artificial_Intelligence_Gui/src/main.cpp",
+    "output": "/home/deji/Documents/Computing/Artificial_Intelligence_Gui/myapp"
+  }
+]
